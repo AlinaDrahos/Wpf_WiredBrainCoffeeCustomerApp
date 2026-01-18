@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WiredBrainCoffee.CustomerApp", "WiredBrainCoffee.CustomerApp\WiredBrainCoffee.CustomerApp.csproj", "{BB176AAD-9EEA-40AB-9ED1-E8D2BE9E2411}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB176AAD-9EEA-40AB-9ED1-E8D2BE9E2411}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB176AAD-9EEA-40AB-9ED1-E8D2BE9E2411}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB176AAD-9EEA-40AB-9ED1-E8D2BE9E2411}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB176AAD-9EEA-40AB-9ED1-E8D2BE9E2411}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A698A459-B60F-4732-888B-F03FE61002BE}
+	EndGlobalSection
+EndGlobal
