@@ -1,0 +1,23 @@
+# Ignore Visual Studio's hidden settings folder
+.vs/
+
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Backup & temporary files
+*.tmp
+*.log
+*.bak
+*.ncb
+*.opendb
+*.VC.db
+
+# Auto-generated files
+Generated\ Files/
